@@ -10,6 +10,11 @@
   📍 Sahiwal, Punjab, Pakistan &nbsp;•&nbsp; 🎓 Riphah International University, Sahiwal
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/github/followers/umararif4472-arch?style=for-the-badge&logo=github&label=Followers&color=17635C" alt="Followers" />
+  <img src="https://komarev.com/ghpvc/?username=umararif4472-arch&label=Profile%20views&color=D99A2B&style=for-the-badge" alt="Profile views" />
+</p>
+
 ---
 
 ### 👨‍💻 About Me
@@ -26,19 +31,12 @@
 
 <br clear="right" />
 
----
+<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%" alt="" />
 
 ### 🧰 Tech I Work With
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://skillicons.dev/icons?i=flutter,dart,react,ts,python,django,firebase,js,html,css,git,github,vscode,nodejs" alt="My tech stack" />
 </p>
 
 ---
@@ -55,6 +53,10 @@
 ---
 
 ### 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=umararif4472-arch&theme=github_dark" alt="Profile details" width="100%" />
+</p>
 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=umararif4472-arch&theme=github_dark" alt="GitHub stats" height="180" />
@@ -74,6 +76,14 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/umararif4472-arch/umararif4472-arch/output/github-contribution-grid-snake.svg" />
   <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/umararif4472-arch/umararif4472-arch/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </picture>
+
+---
+
+### 💬 A Line to Code By
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="A programming quote" />
+</p>
 
 ---
 
