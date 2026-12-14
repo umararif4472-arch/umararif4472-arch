@@ -2,6 +2,12 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B3B39,100:17635C&height=160&section=header&text=Umar%20Arif%20Rana&fontSize=40&fontColor=F2B544&animation=fadeIn" width="100%" alt="Umar Arif Rana" />
 </p>
 
+# Umar Arif Rana
+
+**Umar Arif Rana (Umar Arif)** — Web & Mobile Developer from Sahiwal, Punjab, Pakistan. BS Software Engineering student at Riphah International University Sahiwal. I build live products with React, Flutter and Firebase: [NeighborMart](https://neighbormart-7eff0.web.app) and a [3D portfolio city](https://umararifrana.web.app/world/).
+
+🌐 Portfolio: **[umararifrana.web.app](https://umararifrana.web.app)** · 💼 LinkedIn: **[umar-arif-rana](https://www.linkedin.com/in/umar-arif-rana-36118a382/)**
+
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1200&center=true&vCenter=true&width=560&lines=Software+Engineering+Student;Web+%26+Mobile+Developer;Flutter+%7C+React+%7C+Python;Future+AI+Engineer" alt="Typing intro" />
 </p>
@@ -23,7 +29,7 @@
 
 - 🎓 Software Engineering student at **Riphah International University, Sahiwal**
 - 📱 I build **web and mobile apps** — full-stack web + Flutter
-- 🔭 Currently building **NeighborMart**, a live marketplace for borrowing, renting and selling in Lahore
+- 🔭 Currently building **NeighborMart**, a live marketplace to borrow, rent, buy and sell — made in Pakistan, for everyone
 - 💼 Completed an IT internship at **Artistic Milliners** — built a web scraper that collects 580+ product reviews at zero running cost
 - 🌱 Currently learning **AI and how to build with AI agents**
 - 🎯 Goal: become an **AI Engineer**
@@ -45,7 +51,7 @@
 
 | Project | What it is | Links |
 |---|---|---|
-| **NeighborMart** | Marketplace for Lahore — borrow, rent or sell items, vehicles, properties and venues | [Live site](https://neighbormart-7eff0.web.app) • [Code](https://github.com/umararif4472-arch/neighbormart) |
+| **NeighborMart** | Marketplace made in Pakistan, for everyone — borrow, rent, buy or sell items, vehicles, properties and venues | [Live site](https://neighbormart-7eff0.web.app) • [Code](https://github.com/umararif4472-arch/neighbormart) |
 | **Target Reviews Scraper** | Python/Flask tool from my Artistic Milliners internship — pulls 580+ Target.com reviews for free | [Code](https://github.com/umararif4472-arch/target-reviews-scraper) |
 | **Dental Clinic** | Clinic website built with React + Django | [Code](https://github.com/umararif4472-arch/Dental-Clinic) |
 | **Rope Portfolio** | My portfolio with a 3D guide character that follows you down the page | [Live site](https://umararifrana.web.app) • [Code](https://github.com/umararif4472-arch/rope-portfolio) |
