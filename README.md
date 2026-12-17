@@ -6,7 +6,7 @@
 
 **Umar Arif Rana (Umar Arif)** — Web & Mobile Developer from Sahiwal, Punjab, Pakistan. BS Software Engineering student at Riphah International University Sahiwal. I build live products with React, Flutter and Firebase: [NeighborMart](https://neighbormart-7eff0.web.app) and a [3D portfolio city](https://umararifrana.web.app/world/).
 
-🌐 Portfolio: **[umararifrana.web.app](https://umararifrana.web.app)** · 👋 About: **[Who is Umar Arif?](https://umararifrana.web.app/about-umar-arif/)** · 💼 LinkedIn: **[umar-arif-rana](https://www.linkedin.com/in/umar-arif-rana-36118a382/)**
+🌐 Portfolio: **[umararifrana.web.app](https://umararifrana.web.app)** · 👋 About: **[Who is Umar Arif?](https://umararifrana.web.app/about-umar-arif/)** · 💼 LinkedIn: **[umar-arif-rana](https://www.linkedin.com/in/umar-arif-rana-36118a382/)** · 📸 Instagram: **[@umar_arif_rana_25](https://www.instagram.com/umar_arif_rana_25/)**
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1200&center=true&vCenter=true&width=560&lines=Software+Engineering+Student;Web+%26+Mobile+Developer;Flutter+%7C+React+%7C+Python;Future+AI+Engineer" alt="Typing intro" />
