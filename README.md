@@ -17,15 +17,15 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/github/followers/umararif4472-arch?style=for-the-badge&logo=github&label=Followers&color=17635C" alt="Followers" />
-  <img src="https://komarev.com/ghpvc/?username=umararif4472-arch&label=Profile%20views&color=D99A2B&style=for-the-badge" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/umararifrana?style=for-the-badge&logo=github&label=Followers&color=17635C" alt="Followers" />
+  <img src="https://komarev.com/ghpvc/?username=umararifrana&label=Profile%20views&color=D99A2B&style=for-the-badge" alt="Profile views" />
 </p>
 
 ---
 
 ### 👨‍💻 About Me
 
-<img align="right" src="https://raw.githubusercontent.com/umararif4472-arch/rope-portfolio/main/public/guide-fallback.webp" width="150" alt="Umar's 3D avatar" />
+<img align="right" src="https://raw.githubusercontent.com/umararifrana/rope-portfolio/main/public/guide-fallback-v2.webp" width="150" alt="Umar's 3D avatar" />
 
 - 🎓 Software Engineering student at **Riphah International University, Sahiwal**
 - 📱 I build **web and mobile apps** — full-stack web + Flutter
@@ -51,26 +51,26 @@
 
 | Project | What it is | Links |
 |---|---|---|
-| **NeighborMart** | Marketplace made in Pakistan, for everyone — borrow, rent, buy or sell items, vehicles, properties and venues | [Live site](https://neighbormart-7eff0.web.app) • [Code](https://github.com/umararif4472-arch/neighbormart) |
-| **Target Reviews Scraper** | Python/Flask tool from my Artistic Milliners internship — pulls 580+ Target.com reviews for free | [Code](https://github.com/umararif4472-arch/target-reviews-scraper) |
-| **Dental Clinic** | Clinic website built with React + Django | [Code](https://github.com/umararif4472-arch/Dental-Clinic) |
-| **Rope Portfolio** | My portfolio with a 3D guide character that follows you down the page | [Live site](https://umararifrana.web.app) • [Code](https://github.com/umararif4472-arch/rope-portfolio) |
+| **NeighborMart** | Marketplace made in Pakistan, for everyone — borrow, rent, buy or sell items, vehicles, properties and venues | [Live site](https://neighbormart-7eff0.web.app) • [Code](https://github.com/umararifrana/neighbormart) |
+| **Target Reviews Scraper** | Python/Flask tool from my Artistic Milliners internship — pulls 580+ Target.com reviews for free | [Code](https://github.com/umararifrana/target-reviews-scraper) |
+| **Dental Clinic** | Clinic website built with React + Django | [Code](https://github.com/umararifrana/Dental-Clinic) |
+| **Rope Portfolio** | My portfolio with a 3D guide character that follows you down the page | [Live site](https://umararifrana.web.app) • [Code](https://github.com/umararifrana/rope-portfolio) |
 
 ---
 
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=umararif4472-arch&theme=github_dark" alt="Profile details" width="100%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=umararifrana&theme=github_dark" alt="Profile details" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=umararif4472-arch&theme=github_dark" alt="GitHub stats" height="180" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=umararif4472-arch&theme=github_dark" alt="Repos per language" height="180" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=umararifrana&theme=github_dark" alt="GitHub stats" height="180" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=umararifrana&theme=github_dark" alt="Repos per language" height="180" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=umararif4472-arch&theme=dark&background=0C2E2C&ring=D99A2B&fire=D99A2B&currStreakLabel=D99A2B" alt="GitHub streak" />
+  <img src="https://streak-stats.demolab.com?user=umararifrana&theme=dark&background=0C2E2C&ring=D99A2B&fire=D99A2B&currStreakLabel=D99A2B" alt="GitHub streak" />
 </p>
 
 ---
@@ -78,9 +78,9 @@
 ### 🐍 My Contributions, Eaten by a Snake
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/umararif4472-arch/umararif4472-arch/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/umararif4472-arch/umararif4472-arch/output/github-contribution-grid-snake.svg" />
-  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/umararif4472-arch/umararif4472-arch/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/umararifrana/umararifrana/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/umararifrana/umararifrana/output/github-contribution-grid-snake.svg" />
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/umararifrana/umararifrana/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </picture>
 
 ---
@@ -98,7 +98,7 @@
 <p align="center">
   <a href="https://umararifrana.web.app"><img src="https://img.shields.io/badge/Portfolio-0B3B39?style=for-the-badge&logo=googlechrome&logoColor=F2B544" alt="Portfolio" /></a>
   <a href="mailto:umararif4472@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-  <a href="https://github.com/umararif4472-arch"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://github.com/umararifrana"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
 <p align="center">💼 Open to internships and freelance projects</p>
